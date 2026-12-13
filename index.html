@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Developer Portfolio</title>
     <link rel="stylesheet" href="style.css" />
+
     <!-- font awesome cdn -->
     <link
       rel="stylesheet"
@@ -23,55 +24,265 @@
     />
   </head>
   <body>
-
     <!-- navbar -->
-    <nav class="navbar">
-      <a class="dev" href="">
-        <!-- <img src="images/coding.png" alt="Logo" class="logo" /> -->
-        <h3 class="brandName">Hello World</h3>
-      </a>
-      <!-- <input type="checkbox" id="check" />
-      <label for="check" class="icons"> -->
-      <!-- menu -->
-      <!-- <i id="menuIcon" class="fa-solid fa-bars"></i> -->
-      <!-- cancel -->
-      <!-- <i id="cancelIcon" class="fa-solid fa-x"></i>
-      </label> 
-
-      <!-- navlinks -->
-      <ul class="navlinks">
-        <li><a href="#home" target="_blank" class="link">HOME</a></li>
-        <li><a href="#about" target="_blank" class="link">ABOUT</a></li>
-        <li><a href="#skills" target="_blank" class="link">SKILLS</a></li>
-        <li><a href="#projects" target="_blank" class="link">PROJECTS</a></li>
-        <li><a href="#contact" target="_blank" class="link">CONTACT</a></li>
+    <nav>
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Open or close menu"
+      />
+      <label for="menu-toggle" class="menu-btn" aria-hidden="true"
+        ><span></span><span></span><span></span
+      ></label>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
-    <!-- Home -->
-  <section id="home" class="home">
-      <!-- text content -->
-      <div class="homeText">
-        <p>Welcome to My Portfolio</p>
-       <h1 class="homeTitle">Gokul P </h1>
-        <p class="homePara">Aspiring Full Stack Developer
-          I build responsive and user-friendly
-web interfaces using modern technologies.
-</p>
-        <button class="homeButton">Shop now</button>
-      </div>
-      <!-- image content -->
-      <div class="homeImage">
-        <img
-          class="furnitureImage"
-          src="./images/Modern Tranquil Living Room.png"
-          alt="no image"
-        />
+    <!-- hero -->
+    <div class="hero-wrap" id="home">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="role">Full-stack developer</p>
+          <h1>Hi, I’m Gokul P</h1>
+          <p>
+            I build clean, responsive websites and web apps. I enjoy turning
+            ideas into fast, simple interfaces that people find easy to use.
+          </p>
+          <div class="btns">
+            <a class="btn" href="#projects">View projects</a>
+            <a class="btn outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <img alt="Profile picture" src="./images/pic.jpeg" />
+      </header>
+    </div>
+
+    <!-- about -->
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="box">
+          <h3>Educational background</h3>
+          <p>BCA - 2026 , MG University</p>
+          <p>Higher secondary (Science), 2023</p>
+          <p>SSLC , 2021</p>
+        </div>
+        <div class="box">
+          <h3>Career interests</h3>
+          <ul>
+            <li>Front-end development</li>
+            <li>Full-stack web apps</li>
+            <li>UI and Animation</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Current learning path</h3>
+          <ul>
+            <li>MERN-FullStack</li>
+            <li>API Integratons</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Professional goals</h3>
+          <p>
+            Join a product team as a full-stack developer, contribute to open
+            source, and grow into a lead engineer role within five years.
+          </p>
+        </div>
       </div>
     </section>
-    <!-- About-->
-    <!-- Skills -->
-    <!-- Projects -->
-    <!-- Contact -->
+
+    <!-- skill -->
+    <section id="skills">
+      <h2>My skills</h2>
+      <div class="skill-group">
+        <h3>Frontend</h3>
+        <div class="skills">
+          <div class="skill">
+            <div class="badge html5">
+              <img src="images/HTML5.png" alt="HTML5" />
+            </div>
+            <span>HTML5</span>
+          </div>
+          <div class="skill">
+            <div class="badge css3">
+              <img src="images/css.jpeg" alt="CSS3" />
+            </div>
+            <span>CSS3</span>
+          </div>
+          <div class="skill">
+            <div class="badge javascript-es6">
+              <img src="images/js.jpeg" alt="JavaScript ES6+" />
+            </div>
+            <span>JavaScript ES6+</span>
+          </div>
+          <div class="skill">
+            <div class="badge react">
+              <img src="images/React.png" alt="React" />
+            </div>
+            <span>React</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Backend &amp; Databases</h3>
+        <div class="skills">
+          <div class="skill">
+            <div class="badge node-js">
+              <img src="images/node.jpeg" alt="Node.js" />
+            </div>
+            <span>Node.js</span>
+          </div>
+          <div class="skill">
+            <div class="badge mysql">
+              <img src="images/mysql.jpeg" alt="MySQL" />
+            </div>
+            <span>MySQL</span>
+          </div>
+          <div class="skill">
+            <div class="badge mongodb">
+              <img src="images/MongoDB.png" alt="MongoDb" />
+            </div>
+            <span>MongoDb</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Tools</h3>
+        <div class="skills">
+          <div class="skill">
+            <div class="badge vs-code">
+              <img src="images/vs.jpeg" alt="VS Code" />
+            </div>
+            <span>VS Code</span>
+          </div>
+          <div class="skill">
+            <div class="badge git"><img src="images/git.jpeg" alt="Git" /></div>
+            <span>Git</span>
+          </div>
+          <div class="skill">
+            <div class="badge github">
+              <img src="images/github.jpeg" alt="GitHub" />
+            </div>
+            <span>GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- project -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="info">
+            <h3>Furniture Website</h3>
+            <p>
+              A multi-page store layout with product grids and a responsive
+              header.
+            </p>
+            <span class="tech">HTML</span><span class="tech">CSS</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="info">
+            <h3>Login &amp; Register UI</h3>
+            <p>A clean sign-in and sign-up screen with styled form fields.</p>
+            <span class="tech">HTML</span><span class="tech">CSS</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="info">
+            <h3>Restaurant Website</h3>
+            <p>A landing page with a menu section, gallery .</p>
+            <span class="tech">HTML</span><span class="tech">CSS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="box">
+          <h3>Let’s talk</h3>
+          <p>I’m open to internships, freelance work and full-time roles.</p>
+          <ul class="links">
+            <li>
+              <a href="mailto:gokul@example.com" aria-label="Email"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href=" "
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path
+                    d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Gokulp-14"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M9 19c-4 1.5-4-2-6-2.500M15 21v-3.500c0-1 .1-1.500-.5-2 3-.3 5.500-1.500 5.500-6.500a5 5 0 0 0-1.400-3.500 4.600 4.600 0 0 0-.1-3.500s-1.100-.3-3.500 1.300a12 12 0 0 0-6 0C6.600 2.700 5.500 3 5.500 3a4.600 4.600 0 0 0-.1 3.500A5 5 0 0 0 4 10c0 5 2.500 6.200 5.500 6.500-.6.500-.6 1.200-.5 2V21"
+                  /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <form
+          action="mailto:arun.nair@example.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label
+            >Name<input
+              type="text"
+              name="name"
+              required
+              placeholder="Your name"
+          /></label>
+          <label
+            >Email<input
+              type="email"
+              name="email"
+              required
+              placeholder="you@example.com"
+          /></label>
+          <label
+            >Message<textarea
+              name="message"
+              rows="5"
+              required
+              placeholder="How can I help?"
+            ></textarea>
+          </label>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>© 2026 Gokul Sample portfolio.</footer>
   </body>
 </html>
