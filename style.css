@@ -14,9 +14,6 @@
     line-height: 1.65;
   }
 
-
-
-
   a {
     color: inherit
   }
@@ -43,8 +40,6 @@
     text-align: center;
     margin-bottom: 2.5rem
   }
-
-
 
   /* navbar */
   nav {
@@ -86,6 +81,7 @@
   .menu-btn {
     display: none
   }
+
 
   /* hero */
   .hero-wrap {
@@ -142,7 +138,7 @@
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
-    transition: transform .2s, box-shadow .2s, background .2s
+    transition: transform .2s, box-shadow .2s, background .2s;
   }
 
   .btn:hover {
@@ -169,6 +165,7 @@
     box-shadow: 0 0 40px var(--glow);
     flex-shrink: 0;
   }
+
 
   /* about */
   .about-grid {
@@ -275,6 +272,7 @@
   .badge.react {
     background: #0ea5c9
   }
+
   .badge.mongodb {
     background: #0ea5c9
   }
