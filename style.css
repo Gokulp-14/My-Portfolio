@@ -9,7 +9,6 @@
     --glow: rgba(168, 85, 247, .45);
     --g1: #1b1030;
     --g2: #0d0a14;
-
     font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
     line-height: 1.65;
   }
@@ -96,8 +95,7 @@
     min-height: 80vh;
     max-width: 1000px;
     margin: 0 auto;
-    padding: 3rem 1.25rem"
-
+    padding: 3rem 1.25rem;
   }
 
   .hero-text {
@@ -341,67 +339,66 @@
   }
 
   /* contact */
-  .contact {
-    display: flex;
-    gap: 2rem;
-    flex-wrap: wrap
-  }
+ .contact {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  align-items: flex-start;  
+  width: 100%;
+}
 
-  .contact>* {
-    flex: 1 1 300px
-  }
+.contact > * {
+  flex: 1 1 300px;
+  min-width: 0;
+}
 
-  .links {
-    list-style: none;
-    margin: 0;
-    padding: 0
-  }
+ .links {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
 
-  .links li {
-    margin-bottom: 1rem
-  }
+.links li {
+  margin: 0;
+  padding: 0;
+}
 
-  .links li {
-    display: flex;
-    align-items: center;
-    gap: .8rem;
-    color: var(--muted)
-  }
+.links a {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+  text-decoration: none;
+  box-shadow: 0 0 12px var(--glow);
+  transition: transform .25s, background .25s, color .25s, box-shadow .25s;
+}
 
-  .links svg {
-    width: 22px;
-    height: 22px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round
-  }
+.links i {
+  font-size: 1.25rem;
+  line-height: 1;
+}
 
-  .links a {
-    flex-shrink: 0;
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    border-radius: 10px;
-    border: 1px solid var(--accent);
-    color: var(--accent);
-    transition: background .2s, color .2s, box-shadow .2s
-  }
-
-  .links a:hover,
-  .links a:focus-visible {
-    background: var(--accent);
-    color: #fff;
-    box-shadow: 0 0 16px var(--glow);
-    outline: none
-  }
+.links a:hover,
+.links a:focus-visible {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 0 24px var(--glow);
+  outline: none;
+}
 
   form {
     display: flex;
     flex-direction: column;
-    gap: .9rem
+    gap: .9rem;
+    width: 100%;
+    min-width: 0
   }
 
   label {
@@ -412,6 +409,8 @@
   input,
   textarea {
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     padding: .7rem .9rem;
     margin-top: .3rem;
     border-radius: 8px;
@@ -419,6 +418,10 @@
     background: var(--surface);
     color: inherit;
     font: inherit
+  }
+
+  textarea {
+    resize: vertical
   }
 
   input:focus,
@@ -444,7 +447,6 @@
 
   /* responsive */
   @media (max-width:760px) {
-
 
     nav {
       display: flex;
@@ -555,4 +557,15 @@
     section {
       padding: 3.5rem 1rem
     }
+
+    .contact {
+      flex-direction: column;
+      gap: 1.5rem
+    }
+
+    .contact>* {
+      flex: 1 1 auto;
+      width: 100%
+    }
+    
   }
